@@ -31,3 +31,7 @@ link: https://hackr.io/
 ## 7: SQL
 ### It is a website that contains a lot of SQL Tasks
 link: https://sqlbolt.com/
+
+## 8: Resource Planet (资料星球)
+### Chinese-language directory with AI and programming learning materials. Its catalog is currently free to browse; individual cloud-share pages may require an account. Operated by the submitter.
+link: https://resources.packscena.com/
